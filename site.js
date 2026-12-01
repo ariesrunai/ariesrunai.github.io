@@ -284,3 +284,10 @@ document.getElementById('copy')?.addEventListener('click',function(){
   });
   renderState('idle');schedule();restLater();
 })();
+
+/* 選單「更多」：點外面或按 Esc 會收起（2026-12-01） */
+(function(){
+  var more=document.querySelector('.nav-more');if(!more)return;
+  document.addEventListener('click',function(e){if(more.open&&!more.contains(e.target))more.open=false;});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.open){more.open=false;more.querySelector('summary').focus();}});
+})();

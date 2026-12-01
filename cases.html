@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="/site.css?v=0f31e142">
+<link rel="stylesheet" href="/site.css?v=72fe77ae">
 <link rel="stylesheet" href="/updates.css?v=77e31eb7">
 <link rel="canonical" href="https://ariesrunai.github.io/cases.html">
 </head>
@@ -77,6 +77,54 @@
         </div>
 
       <div class="case-grid">
+      <article class="case" data-mission="09" id="case-ops">
+        <div class="case-card">
+          <div class="card-top"><span class="chip s-real">實際工作專案｜進行中</span><span class="card-kind">AI 分工 · 半自動化</span></div>
+          <h3>傳產行政救星：一個人顧官網、賣場、影片和日報</h3>
+          <p class="hook">把每天的雜事拆成小任務，分給不同的 AI 做；能自動的自動，需要判斷的留給人。</p>
+          <ul class="kpis"><li><b>4 條</b><span>同時負責的工作線</span></li><li><b>3 個 AI</b><span>分工：規劃、執行、驗收</span></li><li><b>半自動</b><span>刻意的設計選擇</span></li></ul>
+          <p class="card-role"><span>角色</span>拆解工作、分配 AI、訂規則、最後驗收</p>
+          <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-ops">看重點<span aria-hidden="true">→</span></button>
+        </div>
+        <dialog class="case-dialog" id="dlg-ops" aria-labelledby="dlg-ops-title">
+          <div class="dlg-head">
+            <div><p class="label">AI 分工 · 半自動化</p><h2 class="dlg-title" id="dlg-ops-title">傳產行政救星：一個人顧官網、賣場、影片和日報</h2><p class="dlg-sub">實際工作專案（2026 年 11 月起，進行中）</p></div>
+            <button class="dlg-close" type="button" aria-label="關閉">×</button>
+          </div>
+          <div class="case-body">
+          <p class="sum">在傳產公司，數位相關的工作常常落在同一個人身上：官網要更新、賣場要上架、產品要做影片、每天還要回報進度。我的做法不是一件一件硬做，而是先把每件事拆成小任務，再看哪一段交給 AI、哪一段一定要人來判斷。</p>
+          <div class="panel">
+            <p class="label" style="margin:0 0 12px">我怎麼分工</p>
+            <div class="table-scroll"><table class="foreshadow-table ops-table">
+              <thead><tr><th>工作線</th><th>交給 AI 的部分</th><th>留給我的部分</th></tr></thead>
+              <tbody>
+                <tr><td>官網全站營運</td><td>一個 AI 分析全站、列出要補的內容並開任務；另一個 AI 進後台照任務修改；第三個 AI 檢查前台改得對不對</td><td>決定先改什麼、跟外包廠商和主管對接、確認每批修改</td></tr>
+                <tr><td>賣場上架</td><td>整理商品資料與文案初稿</td><td>決定套裝與單機怎麼分、確認規格與價格後才上架</td></tr>
+                <tr><td>影片與動畫</td><td>把產品說明書的爆炸圖做成可以播放的網頁組裝動畫；產品影片的靜態場景用圖像 AI 生成，動態畫面交給影片生成工具</td><td>訂組裝規則、逐台檢查有沒有裝錯或多出不存在的零件；寫腳本、挑畫面、後製加字幕</td></tr>
+                <tr><td>每日工作回報</td><td>各工作線下班前產出當日進度，再彙整填進進度表，附上連結與圖片</td><td>確認內容寫得夠具體，主管看得懂</td></tr>
+              </tbody>
+            </table></div>
+            <p class="cap">分工原則：規劃、執行、驗收交給不同的 AI，避免同一個 AI 自己做、自己檢查。</p>
+          </div>
+          <div class="panel">
+            <p class="label" style="margin:0 0 12px">為什麼是半自動，不是全自動</p>
+            <p class="sum" style="margin:0 0 14px">不是做不到全自動，而是有些環節每次都不一樣，硬做成全自動反而更容易出錯。所以我讓 AI 先做出大部分，再由人微調。</p>
+            <div class="chal">
+              <div><b>每台機器結構都不同</b>組裝動畫沒辦法套同一個模板。AI 先做出試跑版，我再逐台修正，每一版另存 v01、v02，舊版不刪。</div>
+              <div><b>有些事要看實物、查庫存</b>零件要實際拍照、規格要跟主管確認；某款零件缺貨時，網站不寫「停產」而是寫「歡迎詢問」，這種判斷留給人。</div>
+              <div><b>有些修改後台改不到</b>首頁版型這類結構，後台沒有欄位可以改，要整理好截圖交給外包廠商處理。</div>
+            </div>
+          </div>
+          <div class="my-role"><h4>我的角色</h4><p>獨立負責四條工作線：拆解任務、分配 AI、訂規則與檢查標準、驗收成果，並向主管回報進度。</p></div>
+          <div class="pbr">
+            <div><h4>PROBLEM</h4><p>一個人要同時顧官網、賣場、影片和回報，每件事都自己做，就每件事都做不深。</p></div>
+            <div><h4>APPROACH</h4><p>先拆任務，再依「重不重複、需不需要判斷」決定交給 AI 還是自己做；規劃、執行、驗收分給不同的 AI。</p></div>
+            <div><h4>RESULT</h4><p>官網英文版的缺漏逐批補齊，組裝動畫已做出鏈鋸、鑽孔機、抽水機等試跑版，每日回報固定在下班前完成。</p></div>
+          </div>
+          <div class="tags"><span class="tag">AI 分工</span><span class="tag">半自動化</span><span class="tag">官網營運</span><span class="tag">網頁動畫</span><span class="tag">跨單位協作</span></div>
+          </div>
+        </dialog>
+      </article>
       <article class="case" data-mission="04" id="case-fol">
         <div class="case-card">
           <div class="card-top"><span class="chip s-real">實際經歷</span><span class="card-kind">社群經營 · 活動統籌</span></div>
@@ -595,7 +643,7 @@
   </button>
 </aside>
 
-<script src="/site.js?v=cbfb3f0e" defer></script>
+<script src="/site.js?v=623d34bb" defer></script>
 
 <script src="/updates.js?v=99efaf06" defer></script>
 </body>

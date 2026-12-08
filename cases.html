@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="/site.css?v=72fe77ae">
+<link rel="stylesheet" href="/site.css?v=8367dedc">
 <link rel="stylesheet" href="/updates.css?v=77e31eb7">
 <link rel="canonical" href="https://ariesrunai.github.io/cases.html">
 </head>
@@ -76,14 +76,18 @@
           <button type="button" data-aud="client" aria-pressed="false">想找人合作</button>
         </div>
 
+      <div class="case-filter" role="group" aria-label="依類別篩選案例"><button type="button" data-cat-filter="all" aria-pressed="true">全部</button><button type="button" data-cat-filter="orch" aria-pressed="false">AI 長任務編排</button><button type="button" data-cat-filter="content" aria-pressed="false">AI 內容產線與品管</button><button type="button" data-cat-filter="ops" aria-pressed="false">營運與社群實戰</button><button type="button" data-cat-filter="build" aria-pressed="false">跨域｜AI 協作實作</button></div>
+      <p class="case-filter-status" aria-live="polite" hidden><span></span><button type="button" class="case-filter-clear">清除篩選 ×</button></p>
+
       <div class="case-grid">
-      <article class="case" data-mission="09" id="case-ops">
+      <article class="case" data-mission="09" id="case-ops" data-cat="orch" data-skills="多 AI 協作|流程設計|電商營運|外包對接|專案追蹤">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-real">實際工作專案｜進行中</span><span class="card-kind">AI 分工 · 半自動化</span></div>
+          <div class="card-top"><span class="chip s-real">實際工作專案｜進行中</span><span class="card-kind">AI 分工 · 半自動化</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>手做一件事，腦動四條線</h3>
           <p class="hook">官網、賣場、影片、日報，我負責拆工作和把關，剩下的交給 AI。</p>
           <ul class="kpis"><li><b>4 條</b><span>同時負責的工作線</span></li><li><b>3 個 AI</b><span>分工：規劃、執行、驗收</span></li><li><b>半自動</b><span>刻意的設計選擇</span></li></ul>
           <p class="card-role"><span>角色</span>拆解工作、分配 AI、訂規則、最後驗收</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="多 AI 協作" aria-pressed="false">多 AI 協作</button><button type="button" class="skill" data-skill="流程設計" aria-pressed="false">流程設計</button><button type="button" class="skill" data-skill="電商營運" aria-pressed="false">電商營運</button><button type="button" class="skill" data-skill="外包對接" aria-pressed="false">外包對接</button><button type="button" class="skill" data-skill="專案追蹤" aria-pressed="false">專案追蹤</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-ops">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-ops" aria-labelledby="dlg-ops-title">
@@ -125,13 +129,14 @@
           </div>
         </dialog>
       </article>
-      <article class="case" data-mission="10" id="case-assembly">
+      <article class="case" data-mission="10" id="case-assembly" data-cat="build" data-skills="互動動畫|AI 協作開發|規則設計|品管標準">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-real">實際工作專案｜持續迭代</span><span class="card-kind">AI 協作 · 網頁動畫</span></div>
+          <div class="card-top"><span class="chip s-real">實際工作專案｜持續迭代</span><span class="card-kind">AI 協作 · 網頁動畫</span><span class="role-badge" title="我定規格與驗收，程式／生成交給 AI 實作">規格與驗收</span></div>
           <h3>說明書看不懂？讓爆炸圖自己組起來</h3>
           <p class="hook">只用原廠手冊的平面爆炸圖，做出可以播放、拖時間軸、查零件的網頁組裝動畫。</p>
           <ul class="kpis"><li><b>64 版</b><span>第一台機器的迭代次數</span></li><li><b>4 種</b><span>機型共用同一套規則</span></li><li><b>0 筆</b><span>重畫或補畫的線條</span></li></ul>
           <p class="card-role"><span>角色</span>定目標、訂組裝規則、逐版驗收；切圖與程式交給 AI</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="互動動畫" aria-pressed="false">互動動畫</button><button type="button" class="skill" data-skill="AI 協作開發" aria-pressed="false">AI 協作開發</button><button type="button" class="skill" data-skill="規則設計" aria-pressed="false">規則設計</button><button type="button" class="skill" data-skill="品管標準" aria-pressed="false">品管標準</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-assembly">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-assembly" aria-labelledby="dlg-assembly-title">
@@ -173,13 +178,14 @@
           </div>
         </dialog>
       </article>
-      <article class="case" data-mission="04" id="case-fol">
+      <article class="case" data-mission="04" id="case-fol" data-cat="ops" data-skills="社群經營|活動統籌|跨角色協作">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-real">實際經歷</span><span class="card-kind">社群經營 · 活動統籌</span></div>
+          <div class="card-top"><span class="chip s-real">實際經歷</span><span class="card-kind">社群經營 · 活動統籌</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>FOL 生命之火：玩家社群與線下賽事</h3>
           <p class="hook">語音平台關閉後，替《黎明死線》玩家建立聚集地，再把線上熱度變成百人線下賽事。</p>
           <ul class="kpis"><li><b>10,000+</b><span>社群規模</span></li><li><b>100+</b><span>賽事到場</span></li><li><b>NT$3,000</b><span>自付場租</span></li></ul>
           <p class="card-role"><span>角色</span>活動統籌：場地、宣傳、人力、現場備援</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="社群經營" aria-pressed="false">社群經營</button><button type="button" class="skill" data-skill="活動統籌" aria-pressed="false">活動統籌</button><button type="button" class="skill" data-skill="跨角色協作" aria-pressed="false">跨角色協作</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-fol">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-fol" aria-labelledby="dlg-fol-title">
@@ -242,13 +248,14 @@
         </dialog>
       </article>
 
-      <article class="case" data-mission="06" id="case-delta">
+      <article class="case" data-mission="06" id="case-delta" data-cat="ops" data-skills="營運分析|資料分析|需求分析">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-study">個人研究</span><span class="card-kind">遊戲營運分析 · 玩家體驗</span></div>
+          <div class="card-top"><span class="chip s-study">個人研究</span><span class="card-kind">遊戲營運分析 · 玩家體驗</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>《三角洲行動》營運分析：撤離模式的風險不對稱</h3>
           <p class="hook">用公開資料拆解撤離模式中一般玩家的體驗問題，提出可驗證的改善方案。</p>
           <ul class="kpis"><li><b>~23%</b><span>賽季中段在線下滑</span></li><li><b>94 則</b><span>玩家評論分類</span></li><li><b>2 項</b><span>改善方案</span></li></ul>
           <p class="card-role"><span>角色</span>獨立研究：資料蒐集、證據強度標示、方案規劃</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="營運分析" aria-pressed="false">營運分析</button><button type="button" class="skill" data-skill="資料分析" aria-pressed="false">資料分析</button><button type="button" class="skill" data-skill="需求分析" aria-pressed="false">需求分析</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-delta">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-delta" aria-labelledby="dlg-delta-title">
@@ -274,13 +281,14 @@
         </dialog>
       </article>
 
-      <article class="case" data-mission="05" id="case-novel">
+      <article class="case" data-mission="05" id="case-novel" data-cat="content" data-skills="規則設計|內容企劃|Prompt 設計">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-self">個人實作</span><span class="card-kind">AI 內容管理 · 世界觀與角色一致性</span></div>
+          <div class="card-top"><span class="chip s-self">個人實作</span><span class="card-kind">AI 內容管理 · 世界觀與角色一致性</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>AI 長篇創作一致性系統</h3>
           <p class="hook">AI 續寫長篇時，用角色卡與伏筆清單管住設定矛盾和資訊提前洩漏。</p>
           <ul class="kpis"><li><b>27 章</b><span>持續同步更新</span></li><li><b>5 項</b><span>續寫前檢查</span></li><li><b>2 區</b><span>角色卡結構</span></li></ul>
           <p class="card-role"><span>角色</span>規劃寫作流程與一致性規則</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="規則設計" aria-pressed="false">規則設計</button><button type="button" class="skill" data-skill="內容企劃" aria-pressed="false">內容企劃</button><button type="button" class="skill" data-skill="Prompt 設計" aria-pressed="false">Prompt 設計</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-novel">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-novel" aria-labelledby="dlg-novel-title">
@@ -313,13 +321,14 @@
       </article>
 
 
-      <article class="case" data-mission="01" id="case-hiace">
+      <article class="case" data-mission="01" id="case-hiace" data-cat="content" data-skills="AI 生圖|品管標準|品牌視覺|社群經營|Prompt 設計">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-real">實際工作專案</span><span class="card-kind">AI 視覺 · 品質管理</span></div>
+          <div class="card-top"><span class="chip s-real">實際工作專案</span><span class="card-kind">AI 視覺 · 品質管理</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>品牌 AI 海報品管系統</h3>
           <p class="hook">把「這張能不能用」的主觀判斷，變成可檢查的 A–D 四級品管標準。</p>
           <ul class="kpis"><li><b>40%→≈0</b><span>需整張重做比例</span></li><li><b>60–80 張</b><span>每月產出</span></li><li><b>A–D</b><span>四級品管</span></li></ul>
           <p class="card-role"><span>角色</span>獨立負責：提示詞、品管標準、修正與歸檔</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="AI 生圖" aria-pressed="false">AI 生圖</button><button type="button" class="skill" data-skill="品管標準" aria-pressed="false">品管標準</button><button type="button" class="skill" data-skill="品牌視覺" aria-pressed="false">品牌視覺</button><button type="button" class="skill" data-skill="社群經營" aria-pressed="false">社群經營</button><button type="button" class="skill" data-skill="Prompt 設計" aria-pressed="false">Prompt 設計</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-hiace">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-hiace" aria-labelledby="dlg-hiace-title">
@@ -392,13 +401,14 @@
         </dialog>
       </article>
 
-      <article class="case" data-mission="02" id="case-dual-ai">
+      <article class="case" data-mission="02" id="case-dual-ai" data-cat="content" data-skills="多 AI 協作|流程設計|內容企劃|社群經營|Prompt 設計">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-poc">PoC｜模擬資料</span><span class="card-kind">多 AI 協作 · 自動化</span></div>
+          <div class="card-top"><span class="chip s-poc">PoC｜模擬資料</span><span class="card-kind">多 AI 協作 · 自動化</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>雙 AI 社群內容生產線</h3>
           <p class="hook">用固定的 JSON 交接格式，讓 Claude 與 GPT 穩定產出一整個月的社群內容。</p>
           <ul class="kpis"><li><b>14 篇</b><span>完整跑通</span></li><li><b>8 種</b><span>貼文類型</span></li><li><b>v1.1</b><span>交接格式迭代</span></li></ul>
           <p class="card-role"><span>角色</span>流程設計與驗證：分工、測試、QA 規則</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="多 AI 協作" aria-pressed="false">多 AI 協作</button><button type="button" class="skill" data-skill="流程設計" aria-pressed="false">流程設計</button><button type="button" class="skill" data-skill="內容企劃" aria-pressed="false">內容企劃</button><button type="button" class="skill" data-skill="社群經營" aria-pressed="false">社群經營</button><button type="button" class="skill" data-skill="Prompt 設計" aria-pressed="false">Prompt 設計</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-dual-ai">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-dual-ai" aria-labelledby="dlg-dual-ai-title">
@@ -463,13 +473,14 @@
         </dialog>
       </article>
 
-      <article class="case" data-mission="03" id="case-dept-ai">
+      <article class="case" data-mission="03" id="case-dept-ai" data-cat="build" data-skills="AI 導入|API 串接|規則設計|原型製作|AI 協作開發">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-poc">PoC｜可運作原型</span><span class="card-kind">AI 導入 · 權限設計</span></div>
+          <div class="card-top"><span class="chip s-poc">PoC｜可運作原型</span><span class="card-kind">AI 導入 · 權限設計</span><span class="role-badge" title="我定規格與驗收，程式／生成交給 AI 實作">規格與驗收</span></div>
           <h3>企業部門 AI 助理原型</h3>
           <p class="hook">在大型語言模型前面加一層規則，防止跨部門資訊外洩與越權回答。</p>
           <ul class="kpis"><li><b>3 層</b><span>規則架構</span></li><li><b>雙向</b><span>跨部門測試通過</span></li><li><b>Claude API</b><span>實際串接</span></li></ul>
           <p class="card-role"><span>角色</span>需求定義與架構決策：三層規則、測試驗收</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="AI 導入" aria-pressed="false">AI 導入</button><button type="button" class="skill" data-skill="API 串接" aria-pressed="false">API 串接</button><button type="button" class="skill" data-skill="規則設計" aria-pressed="false">規則設計</button><button type="button" class="skill" data-skill="原型製作" aria-pressed="false">原型製作</button><button type="button" class="skill" data-skill="AI 協作開發" aria-pressed="false">AI 協作開發</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-dept-ai">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-dept-ai" aria-labelledby="dlg-dept-ai-title">
@@ -534,13 +545,14 @@
           </div>
         </dialog>
       </article>
-      <article class="case" data-mission="08" id="case-yunyue">
+      <article class="case" data-mission="08" id="case-yunyue" data-cat="build" data-skills="AI 生圖|品牌視覺|原型製作">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-self">個人 IP 實作</span><span class="card-kind">AI 角色 IP · 2D／貼圖／3D</span></div>
+          <div class="card-top"><span class="chip s-self">個人 IP 實作</span><span class="card-kind">AI 角色 IP · 2D／貼圖／3D</span><span class="role-badge" title="我定規格與驗收，程式／生成交給 AI 實作">規格與驗收</span></div>
           <h3>雲月 IP：從 AI 角色設計到 3D 模型與貼圖</h3>
           <p class="hook">從一張 AI 角色設計出發，延伸成網站導覽動畫、九宮格表情貼圖，以及可旋轉的 3D 模型。</p>
           <ul class="kpis"><li><b>73 張</b><span>導覽動畫影格</span></li><li><b>9 款</b><span>表情貼圖</span></li><li><b>9 點</b><span>3D 僅付費生成一次</span></li></ul>
           <p class="card-role"><span>角色</span>角色定位、方向決策、預算核准與成果驗收</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="AI 生圖" aria-pressed="false">AI 生圖</button><button type="button" class="skill" data-skill="品牌視覺" aria-pressed="false">品牌視覺</button><button type="button" class="skill" data-skill="原型製作" aria-pressed="false">原型製作</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-yunyue">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-yunyue" aria-labelledby="dlg-yunyue-title">
@@ -591,13 +603,14 @@
           </div>
         </dialog>
       </article>
-      <article class="case" data-mission="07" id="case-ai-system">
+      <article class="case" data-mission="07" id="case-ai-system" data-cat="orch" data-skills="AI 治理|多 AI 協作|流程設計|規則設計">
         <div class="case-card">
-          <div class="card-top"><span class="chip s-self">個人實作｜持續迭代</span><span class="card-kind">AI 治理 · 流程設計</span></div>
+          <div class="card-top"><span class="chip s-self">個人實作｜持續迭代</span><span class="card-kind">AI 治理 · 流程設計</span><span class="role-badge" title="從需求到成果由我規劃與執行">主導設計</span></div>
           <h3>個人 AI 作業系統（AI System Manual）</h3>
           <p class="hook">把多個 AI 工具的使用方式，整理成可維護的治理規則，而不是零散的提示詞。</p>
           <ul class="kpis"><li><b>4 層</b><span>規則架構</span></li><li><b>3 級</b><span>風險分級查核</span></li><li><b>8 步</b><span>標準流程</span></li></ul>
           <p class="card-role"><span>角色</span>獨立規劃與維護整套規則架構</p>
+          <div class="skill-tags" aria-label="技能標籤"><button type="button" class="skill" data-skill="AI 治理" aria-pressed="false">AI 治理</button><button type="button" class="skill" data-skill="多 AI 協作" aria-pressed="false">多 AI 協作</button><button type="button" class="skill" data-skill="流程設計" aria-pressed="false">流程設計</button><button type="button" class="skill" data-skill="規則設計" aria-pressed="false">規則設計</button></div>
           <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="dlg-ai-system">看重點<span aria-hidden="true">→</span></button>
         </div>
         <dialog class="case-dialog" id="dlg-ai-system" aria-labelledby="dlg-ai-system-title">
@@ -691,7 +704,7 @@
   </button>
 </aside>
 
-<script src="/site.js?v=af43cfb6" defer></script>
+<script src="/site.js?v=d20c5ca2" defer></script>
 
 <script src="/updates.js?v=99efaf06" defer></script>
 </body>

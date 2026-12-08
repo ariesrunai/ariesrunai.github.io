@@ -291,3 +291,41 @@ document.getElementById('copy')?.addEventListener('click',function(){
   document.addEventListener('click',function(e){if(more.open&&!more.contains(e.target))more.open=false;});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.open){more.open=false;more.querySelector('summary').focus();}});
 })();
+
+/* 案例篩選：上方類別按鈕＋卡片技能標籤（點標籤＝只看含此標籤的案例） */
+(function(){
+  var grid=document.querySelector('#cases .case-grid'); if(!grid)return;
+  var catBtns=Array.from(document.querySelectorAll('[data-cat-filter]'));
+  var status=document.querySelector('.case-filter-status'), statusText=status&&status.querySelector('span');
+  var clearBtn=document.querySelector('.case-filter-clear');
+  var cat='all', skill='';
+  function cards(){return Array.from(grid.querySelectorAll('article.case[data-cat]'));}
+  function render(){
+    var shown=0;
+    cards().forEach(function(a){
+      var ok=(cat==='all'||a.dataset.cat===cat)&&(!skill||(a.dataset.skills||'').split('|').indexOf(skill)>-1);
+      a.hidden=!ok; if(ok)shown++;
+    });
+    catBtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.catFilter===cat));});
+    document.querySelectorAll('#cases .skill').forEach(function(b){b.setAttribute('aria-pressed',String(!!skill&&b.dataset.skill===skill));});
+    if(status){
+      var on=cat!=='all'||!!skill;
+      status.hidden=!on;
+      if(on&&statusText){
+        var parts=[];
+        if(cat!=='all'){var cb=catBtns.find(function(b){return b.dataset.catFilter===cat;});if(cb)parts.push(cb.textContent);}
+        if(skill)parts.push('標籤「'+skill+'」');
+        statusText.textContent='篩選：'+parts.join(' ＋ ')+'｜共 '+shown+' 個案例';
+      }
+    }
+  }
+  catBtns.forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.catFilter;render();if(window.ariesTrack)ariesTrack('filter_cat_'+cat);});});
+  grid.addEventListener('click',function(e){
+    var t=e.target.closest('.skill'); if(!t)return;
+    e.stopPropagation();
+    skill=(skill===t.dataset.skill)?'':t.dataset.skill; render();
+    if(skill&&window.ariesTrack)ariesTrack('filter_skill');
+  });
+  if(clearBtn)clearBtn.addEventListener('click',function(){cat='all';skill='';render();});
+  render();
+})();

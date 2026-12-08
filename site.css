@@ -760,3 +760,19 @@ body:not([data-page="lab"]) main > .wrap,body:not([data-page="lab"]) footer > .w
 .ops-table{min-width:560px}
 .ops-table td:first-child{white-space:nowrap;font-weight:700;color:var(--fg)}
 .ops-table td{color:#C9CDD6;line-height:1.7}
+
+/* 案例篩選與技能標籤（2026-12-08） */
+.case-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.case-filter button{font-family:var(--body);font-size:14px;padding:6px 14px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;border-radius:6px}
+.case-filter button:hover{border-color:var(--accent)}
+.case-filter button[aria-pressed="true"]{border-color:var(--red);background:rgba(198,40,61,.12);font-weight:700}
+.case-filter-status{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 16px;font-size:14px;color:var(--muted)}
+.case-filter-status[hidden]{display:none}
+.case-filter-clear{font-size:13px;padding:3px 10px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;border-radius:6px}
+.role-badge{font-size:12px;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.06);color:#C9CBD2;border:1px dashed var(--line)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.skill{font-family:var(--mono);font-size:12px;letter-spacing:.02em;padding:3px 9px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;border-radius:6px;line-height:1.5}
+.skill:hover{color:var(--fg);border-color:var(--accent)}
+.skill[aria-pressed="true"]{color:var(--fg);border-color:var(--red);background:rgba(198,40,61,.12)}
+.case-grid article.case[hidden]{display:none}
+.skill-tags + .case-open{margin-top:0}
